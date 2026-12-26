@@ -1,0 +1,10 @@
+node_modules
+dist
+release
+old
+voice/old
+voice/*.mp3
+voice/*.wav
+tools/tts.ps1
+PROGRESS.md
+*.log

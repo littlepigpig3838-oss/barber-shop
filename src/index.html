@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1"><title>巷口快剪</title><style>/*CSS*/</style></head>
+<body>
+<canvas id="c"></canvas><div id="ring"></div>
+<div id="hud" hidden>
+  <section id="who" class="pn"><div class="num"><small>現在號碼</small><b id="num">001</b></div><div class="wi"><strong id="wname"></strong><span id="wnote"></span><div class="mood"><i id="face"></i><div class="bar"><u id="moodbar"></u></div></div></div></section>
+  <section id="cash"><div class="pn led"><small>錢箱</small><b id="money">$0</b></div><div class="pn led" id="clock" hidden><small>剩下</small><b id="time">3:00</b></div><button id="pause" class="dk" aria-label="選單">選單</button></section>
+  <aside id="card" class="pn"><header><span>剪髮單</span><b id="style"></b></header><div class="photos"><canvas id="ph0" width="200" height="236"></canvas><canvas id="ph1" width="200" height="236"></canvas></div>
+    <div class="map"><svg id="map" viewBox="0 0 150 150"></svg><ul id="regs"></ul></div><ul id="extra"></ul></aside>
+  <section id="ruler" class="pn"><header>留長度</header><div id="lenv"></div><div id="rl"><div id="ticks"></div><div id="goalm"></div><div id="hairb"></div><div id="knob"></div></div><div id="hov">指著頭髮<br>看長度</div></section>
+  <section id="dyes" class="pn" hidden><header>染劑</header><div id="dyel"></div></section>
+  <div id="views"><button class="dk" data-v="l" title="往左轉（A）">◀<em>A</em></button><button class="dk" data-v="f">正面<em>F</em></button><button class="dk" data-v="b">背面<em>B</em></button><button class="dk" data-v="r" title="往右轉（D）">▶<em>D</em></button><button class="dk" id="guide">對照<em>Tab</em></button></div>
+  <button id="hint"><small>下一步</small><span id="hintt"></span></button>
+  <nav id="tools"></nav>
+  <button id="done"><b>收工</b><small>按住空白鍵</small><svg viewBox="0 0 100 100"><circle id="donec" cx="50" cy="50" r="46"/></svg></button>
+</div>
+<div id="talk" hidden><div class="nm" id="tn"></div><p id="tt"></p><div id="ch"></div></div>
+<div id="toast"></div><div id="flash"></div><div id="fade"></div>
+<div id="screen"><div class="load"><h1>巷口快剪</h1><div class="bar"><u id="lb"></u></div></div></div>
+/*ASSETS*/<script type="application/octet-stream" id="voice">/*VOICE*/</script><script type="application/json" id="voice-index">/*INDEX*/</script>
+<script type="module">/*JS*/</script></body></html>
